@@ -1,0 +1,23 @@
+name: macOS
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build-and-test:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: xcodebuild -version && swift --version
+      - name: Unit tests
+        run: make test
+      - name: Compile mounted fidelity probe
+        run: |
+          xcrun clang -Wall -Wextra -Werror -mmacosx-version-min=26.0 -fsyntax-only Tests/MountedTests/fidelity.c
+          xcrun clang -Wall -Wextra -Werror -mmacosx-version-min=26.0 -fsyntax-only Tests/MountedTests/workflows.c
+      - name: Build app, CLI and extension
+        run: make build-unsigned
+      - name: CLI smoke checks
+        run: make smoke

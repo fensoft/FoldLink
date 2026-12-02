@@ -1,0 +1,27 @@
+name: Unsigned universal build
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - name: Direct tests
+        run: make test
+      - name: Compile and package universal app without signing
+        run: make release-unsigned
+      - name: Ensure public-release gate rejects the unsigned build
+        run: |
+          if scripts/verify-release.sh build/Build/Products/Release/FoldLink.app > release-check.log 2>&1; then
+            echo 'Unsigned app unexpectedly passed release gate' >&2
+            exit 1
+          fi
+          cat release-check.log
+          grep -q 'Developer ID signature verification failed\|Developer ID Application signature required' release-check.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FoldLink-unsigned-universal-not-installable
+          path: artifacts/FoldLink-*-unsigned.zip*
+          if-no-files-found: error

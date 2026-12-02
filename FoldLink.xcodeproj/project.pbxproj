@@ -1,0 +1,535 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B20000000000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000002 /* Assets.xcassets */; };
+		B10000000000000000000001 /* Login agent in Embed Login Agent */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* Login agent */; };
+		0B1528885A23C521FE631F0C /* FoldLinkCore in Frameworks */ = {isa = PBXBuildFile; productRef = 9A062597343EE9129D5E36FD /* FoldLinkCore */; };
+		4EE8A94D4DA98854BF9BBC9C /* App/FoldLinkApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F85F6FCD8DACE3C90908AD2 /* App/FoldLinkApp.swift */; };
+		5535B294ACE4754BB46E5F9B /* foldlink_bindmount in Embed CLI */ = {isa = PBXBuildFile; fileRef = 9FAA4D15ABA4933F0D8266EC /* foldlink_bindmount */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		5CB273983DE5919B89B552DB /* Extension/FoldLinkVolume+Directories.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE94E7E743C0AA95D24AF3ED /* Extension/FoldLinkVolume+Directories.swift */; };
+		6E0C60221F3A3952321BF25C /* FoldLinkCore in Frameworks */ = {isa = PBXBuildFile; productRef = 31F25810A20F5C4AB5BB2551 /* FoldLinkCore */; };
+		794C0CE03FC5408E54C070DF /* Extension/FoldLinkExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53CE050462CC32C486FBA675 /* Extension/FoldLinkExtension.swift */; };
+		9CF906B3D3762CB33F825D0B /* FoldLinkFS.appex in Embed Filesystem Extension */ = {isa = PBXBuildFile; fileRef = 69DC2EFD233B62AF1DCCB79C /* FoldLinkFS.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		A98FC8A2B565E3B9B526328E /* App/MountModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5D980B049EED00E9D8ADB82 /* App/MountModel.swift */; };
+		AD81853B6835F933E766CC00 /* Extension/FoldLinkVolume+Attributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DFAA0BFE3ED5D2E12D05A36 /* Extension/FoldLinkVolume+Attributes.swift */; };
+		BE8AD932C5DD25846F60C0AF /* App/ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEF203333394C4A300CC4251 /* App/ContentView.swift */; };
+		BF8370DB855F1DAA20A01C56 /* Extension/FoldLinkVolume.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC7149A7F81AD7B14C9232AB /* Extension/FoldLinkVolume.swift */; };
+		CE757C71FDE11B930250B423 /* Sources/foldlink_bindmount/main.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8AE402E177D9B830C718A4C /* Sources/foldlink_bindmount/main.swift */; };
+		DD9C8D578AE6E47816584C68 /* Extension/LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = E427C4B0275970ADB00CA323 /* Extension/LICENSE.txt */; };
+		DDAA16168DC7BA4B134596D4 /* Extension/FSNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F586CD46AF80B3BC11922B8 /* Extension/FSNode.swift */; };
+		F32827AE8D39A0D49C2DE2E0 /* Extension/FoldLinkFileSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEC60C3F01DB853D62902553 /* Extension/FoldLinkFileSystem.swift */; };
+		FFC2AA1112578CEE7C367C7D /* THIRD_PARTY_NOTICES.md in Resources */ = {isa = PBXBuildFile; fileRef = E92B147BFC402D1B82FC125B /* THIRD_PARTY_NOTICES.md */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		26FA2C5B710807ED41C7FACD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 244210E48437B6556980A702 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2E4B17E514DB335ACFDEA678;
+			remoteInfo = cli;
+		};
+		2EBCA728ED491A90A03C2E8A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 244210E48437B6556980A702 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C08D743E086FDC2F47462338;
+			remoteInfo = extension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B10000000000000000000003 /* Embed Login Agent */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Library/LaunchAgents";
+			dstSubfolderSpec = 16;
+			files = (B10000000000000000000001 /* Login agent in Embed Login Agent */,);
+			name = "Embed Login Agent";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E674DD0582348A82260812B /* Embed Filesystem Extension */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(EXTENSIONS_FOLDER_PATH)";
+			dstSubfolderSpec = 16;
+			files = (
+				9CF906B3D3762CB33F825D0B /* FoldLinkFS.appex in Embed Filesystem Extension */,
+			);
+			name = "Embed Filesystem Extension";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CE4C1B087E1520D839C05D20 /* Embed CLI */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+				5535B294ACE4754BB46E5F9B /* foldlink_bindmount in Embed CLI */,
+			);
+			name = "Embed CLI";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B20000000000000000000002 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = App/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		B10000000000000000000002 /* Login agent */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = App/io.github.foldlink.automount.plist; sourceTree = SOURCE_ROOT; };
+		3F586CD46AF80B3BC11922B8 /* Extension/FSNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extension/FSNode.swift; sourceTree = SOURCE_ROOT; };
+		53CE050462CC32C486FBA675 /* Extension/FoldLinkExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extension/FoldLinkExtension.swift; sourceTree = SOURCE_ROOT; };
+		5F85F6FCD8DACE3C90908AD2 /* App/FoldLinkApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/FoldLinkApp.swift; sourceTree = SOURCE_ROOT; };
+		69DC2EFD233B62AF1DCCB79C /* FoldLinkFS.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.extensionkit-extension"; includeInIndex = 0; path = FoldLinkFS.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		81F31879437340D5CD6ED968 /* FoldLink.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FoldLink.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9DFAA0BFE3ED5D2E12D05A36 /* Extension/FoldLinkVolume+Attributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Extension/FoldLinkVolume+Attributes.swift"; sourceTree = SOURCE_ROOT; };
+		9FAA4D15ABA4933F0D8266EC /* foldlink_bindmount */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = foldlink_bindmount; sourceTree = BUILT_PRODUCTS_DIR; };
+		B8AE402E177D9B830C718A4C /* Sources/foldlink_bindmount/main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/foldlink_bindmount/main.swift; sourceTree = SOURCE_ROOT; };
+		BEC60C3F01DB853D62902553 /* Extension/FoldLinkFileSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extension/FoldLinkFileSystem.swift; sourceTree = SOURCE_ROOT; };
+		DEF203333394C4A300CC4251 /* App/ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/ContentView.swift; sourceTree = SOURCE_ROOT; };
+		E427C4B0275970ADB00CA323 /* Extension/LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Extension/LICENSE.txt; sourceTree = SOURCE_ROOT; };
+		E5D980B049EED00E9D8ADB82 /* App/MountModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/MountModel.swift; sourceTree = SOURCE_ROOT; };
+		E92B147BFC402D1B82FC125B /* THIRD_PARTY_NOTICES.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = THIRD_PARTY_NOTICES.md; sourceTree = SOURCE_ROOT; };
+		EE94E7E743C0AA95D24AF3ED /* Extension/FoldLinkVolume+Directories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Extension/FoldLinkVolume+Directories.swift"; sourceTree = SOURCE_ROOT; };
+		FC7149A7F81AD7B14C9232AB /* Extension/FoldLinkVolume.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extension/FoldLinkVolume.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1B85B821D2F93F337F70D49F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E0C60221F3A3952321BF25C /* FoldLinkCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		33A2F6036A35954F3B46C7D4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0B1528885A23C521FE631F0C /* FoldLinkCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A95305F8E654CBE4C26B1AE0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A3E27B8CA818264D75C8D81 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				81F31879437340D5CD6ED968 /* FoldLink.app */,
+				69DC2EFD233B62AF1DCCB79C /* FoldLinkFS.appex */,
+				9FAA4D15ABA4933F0D8266EC /* foldlink_bindmount */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AD936FCBED631FA67E05C3EA = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000002 /* Assets.xcassets */,
+				B10000000000000000000002 /* Login agent */,
+				E5D980B049EED00E9D8ADB82 /* App/MountModel.swift */,
+				5F85F6FCD8DACE3C90908AD2 /* App/FoldLinkApp.swift */,
+				DEF203333394C4A300CC4251 /* App/ContentView.swift */,
+				EE94E7E743C0AA95D24AF3ED /* Extension/FoldLinkVolume+Directories.swift */,
+				9DFAA0BFE3ED5D2E12D05A36 /* Extension/FoldLinkVolume+Attributes.swift */,
+				3F586CD46AF80B3BC11922B8 /* Extension/FSNode.swift */,
+				FC7149A7F81AD7B14C9232AB /* Extension/FoldLinkVolume.swift */,
+				53CE050462CC32C486FBA675 /* Extension/FoldLinkExtension.swift */,
+				BEC60C3F01DB853D62902553 /* Extension/FoldLinkFileSystem.swift */,
+				B8AE402E177D9B830C718A4C /* Sources/foldlink_bindmount/main.swift */,
+				0A3E27B8CA818264D75C8D81 /* Products */,
+				BF959BCB30BF61B500B1A982 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		BF959BCB30BF61B500B1A982 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				E92B147BFC402D1B82FC125B /* THIRD_PARTY_NOTICES.md */,
+				E427C4B0275970ADB00CA323 /* Extension/LICENSE.txt */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2E4B17E514DB335ACFDEA678 /* FoldLinkCLI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 155296AD05FE7F49FEE12DF0 /* Build configuration list for PBXNativeTarget "FoldLinkCLI" */;
+			buildPhases = (
+				19B37E4D0CFCE5AD14849C1D /* Sources */,
+				33A2F6036A35954F3B46C7D4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FoldLinkCLI;
+			packageProductDependencies = (
+				9A062597343EE9129D5E36FD /* FoldLinkCore */,
+			);
+			productName = FoldLinkCLI;
+			productReference = 9FAA4D15ABA4933F0D8266EC /* foldlink_bindmount */;
+			productType = "com.apple.product-type.tool";
+		};
+		8C1A045E96B998B40533C7FF /* FoldLink */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5D32D499D7738AB763D0FB39 /* Build configuration list for PBXNativeTarget "FoldLink" */;
+			buildPhases = (
+				17655138DE091C505416ABEA /* Sources */,
+				1B85B821D2F93F337F70D49F /* Frameworks */,
+				D18FD5E61A9286359343951E /* Resources */,
+				2E674DD0582348A82260812B /* Embed Filesystem Extension */,
+				CE4C1B087E1520D839C05D20 /* Embed CLI */,
+				B10000000000000000000003 /* Embed Login Agent */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E7E7442C6E7A977F0D8009A9 /* PBXTargetDependency */,
+				782A2B31D095F55DF8216959 /* PBXTargetDependency */,
+			);
+			name = FoldLink;
+			packageProductDependencies = (
+				31F25810A20F5C4AB5BB2551 /* FoldLinkCore */,
+			);
+			productName = FoldLink;
+			productReference = 81F31879437340D5CD6ED968 /* FoldLink.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C08D743E086FDC2F47462338 /* FoldLinkFS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CCDBBB4BDE6B2EA584B0949F /* Build configuration list for PBXNativeTarget "FoldLinkFS" */;
+			buildPhases = (
+				DE0368F848B99E6FE7C8F723 /* Sources */,
+				A95305F8E654CBE4C26B1AE0 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FoldLinkFS;
+			packageProductDependencies = (
+			);
+			productName = FoldLinkFS;
+			productReference = 69DC2EFD233B62AF1DCCB79C /* FoldLinkFS.appex */;
+			productType = "com.apple.product-type.extensionkit-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		244210E48437B6556980A702 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 9879E227F5AD614B3D33074F /* Build configuration list for PBXProject "FoldLink" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AD936FCBED631FA67E05C3EA;
+			packageReferences = (
+				BC4A71180870F7945155FBB0 /* XCLocalSwiftPackageReference "." */,
+			);
+			productRefGroup = 0A3E27B8CA818264D75C8D81 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8C1A045E96B998B40533C7FF /* FoldLink */,
+				C08D743E086FDC2F47462338 /* FoldLinkFS */,
+				2E4B17E514DB335ACFDEA678 /* FoldLinkCLI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D18FD5E61A9286359343951E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B20000000000000000000001 /* Assets.xcassets in Resources */,
+				FFC2AA1112578CEE7C367C7D /* THIRD_PARTY_NOTICES.md in Resources */,
+				DD9C8D578AE6E47816584C68 /* Extension/LICENSE.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		17655138DE091C505416ABEA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A98FC8A2B565E3B9B526328E /* App/MountModel.swift in Sources */,
+				4EE8A94D4DA98854BF9BBC9C /* App/FoldLinkApp.swift in Sources */,
+				BE8AD932C5DD25846F60C0AF /* App/ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		19B37E4D0CFCE5AD14849C1D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE757C71FDE11B930250B423 /* Sources/foldlink_bindmount/main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE0368F848B99E6FE7C8F723 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5CB273983DE5919B89B552DB /* Extension/FoldLinkVolume+Directories.swift in Sources */,
+				AD81853B6835F933E766CC00 /* Extension/FoldLinkVolume+Attributes.swift in Sources */,
+				DDAA16168DC7BA4B134596D4 /* Extension/FSNode.swift in Sources */,
+				BF8370DB855F1DAA20A01C56 /* Extension/FoldLinkVolume.swift in Sources */,
+				794C0CE03FC5408E54C070DF /* Extension/FoldLinkExtension.swift in Sources */,
+				F32827AE8D39A0D49C2DE2E0 /* Extension/FoldLinkFileSystem.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		782A2B31D095F55DF8216959 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2E4B17E514DB335ACFDEA678 /* FoldLinkCLI */;
+			targetProxy = 26FA2C5B710807ED41C7FACD /* PBXContainerItemProxy */;
+		};
+		E7E7442C6E7A977F0D8009A9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C08D743E086FDC2F47462338 /* FoldLinkFS */;
+			targetProxy = 2EBCA728ED491A90A03C2E8A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		03D805C4B8CCF3EC065FF94C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ENABLE_APP_SANDBOX = NO;
+				INSTALL_PATH = /usr/local/bin;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_MODULE_NAME = FoldLinkCLI;
+				PRODUCT_NAME = foldlink_bindmount;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		074A85165A7F62B4C52B1785 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Extension/FoldLink.entitlements;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Extension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "FoldLink Filesystem";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.foldlink.app.filesystem;
+				PRODUCT_NAME = FoldLinkFS;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		0D9B6C467828201280D620A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				ENABLE_APP_SANDBOX = NO;
+				EXECUTABLE_NAME = FoldLinkApp;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = FoldLink;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.foldlink.app;
+				PRODUCT_MODULE_NAME = FoldLinkApp;
+				PRODUCT_NAME = FoldLink;
+				SKIP_INSTALL = NO;
+			};
+			name = Debug;
+		};
+		3CCE7051BAA1B8E65CDEECD3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9C2835E2E47A076E76BBE89C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Extension/FoldLink.entitlements;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Extension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "FoldLink Filesystem";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.foldlink.app.filesystem;
+				PRODUCT_NAME = FoldLinkFS;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		DDF21B199221E8D6A416D7D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ENABLE_APP_SANDBOX = NO;
+				INSTALL_PATH = /usr/local/bin;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_MODULE_NAME = FoldLinkCLI;
+				PRODUCT_NAME = foldlink_bindmount;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		E532E4CDC1E6865CE523475E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				ENABLE_APP_SANDBOX = NO;
+				EXECUTABLE_NAME = FoldLinkApp;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = FoldLink;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.foldlink.app;
+				PRODUCT_MODULE_NAME = FoldLinkApp;
+				PRODUCT_NAME = FoldLink;
+				SKIP_INSTALL = NO;
+			};
+			name = Release;
+		};
+		EB9B6A82A6FECD10C0E43155 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		155296AD05FE7F49FEE12DF0 /* Build configuration list for PBXNativeTarget "FoldLinkCLI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDF21B199221E8D6A416D7D1 /* Debug */,
+				03D805C4B8CCF3EC065FF94C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5D32D499D7738AB763D0FB39 /* Build configuration list for PBXNativeTarget "FoldLink" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D9B6C467828201280D620A8 /* Debug */,
+				E532E4CDC1E6865CE523475E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9879E227F5AD614B3D33074F /* Build configuration list for PBXProject "FoldLink" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3CCE7051BAA1B8E65CDEECD3 /* Debug */,
+				EB9B6A82A6FECD10C0E43155 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CCDBBB4BDE6B2EA584B0949F /* Build configuration list for PBXNativeTarget "FoldLinkFS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				074A85165A7F62B4C52B1785 /* Debug */,
+				9C2835E2E47A076E76BBE89C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		BC4A71180870F7945155FBB0 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		31F25810A20F5C4AB5BB2551 /* FoldLinkCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BC4A71180870F7945155FBB0 /* XCLocalSwiftPackageReference "." */;
+			productName = FoldLinkCore;
+		};
+		9A062597343EE9129D5E36FD /* FoldLinkCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BC4A71180870F7945155FBB0 /* XCLocalSwiftPackageReference "." */;
+			productName = FoldLinkCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 244210E48437B6556980A702 /* Project object */;
+}

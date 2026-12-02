@@ -1,0 +1,10 @@
+{
+  "mode": "built-in image_gen",
+  "purpose": "Selected FoldLink main app icon: linked folders",
+  "variants": [
+    {
+      "label": "1 — Linked folders",
+      "prompt": "Use case: logo-brand. Create a premium macOS desktop application icon for FoldLink, a developer utility that makes one folder accessible through another folder. One single icon, centered on a square 1024x1024 canvas. Native macOS icon proportions: a large rounded-square tile with continuous rounded corners, approximately 84 percent of canvas width, with comfortable transparent margins outside it. Elegant restrained dimensional materials, tactile edges, soft top-left lighting and subtle depth; an instantly recognizable bold silhouette at 32 pixels. Icon artwork only, no words, letters, labels, numbers, watermark, UI screenshot or presentation board. Keep the rounded-square tile opaque, with true alpha transparency outside the tile and its small natural shadow. Concept: two overlapping saturated blue Finder-like folder forms connected by a single small polished silver chain link. The folder silhouettes are the main visual, not a complex chain. Warm white porcelain rounded-square tile, luminous blue folder material, understated professional macOS utility aesthetic. Front-facing composition with very subtle sculptural depth, calm and precise."
+    }
+  ]
+}

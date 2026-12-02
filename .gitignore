@@ -1,0 +1,25 @@
+.DS_Store
+._*
+.build/
+build/
+artifacts/
+.work/
+.apple-sample-metadata.json
+xcuserdata/
+*.xcuserstate
+.superpowers/
+.swiftpm/
+/poc/
+
+# Local credentials and signing files
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.p8
+*.key
+*.pem
+*.cer
+*.mobileprovision
+*.provisionprofile
